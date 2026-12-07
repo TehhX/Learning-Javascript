@@ -59,7 +59,7 @@
     let lenA = strA.length
     console.log(strA + " is " + lenA + " chars long. Its last character is '" + strA[lenA - 1] + "'.")
 
-    let strB = 'This string has "quotes" inside it becasue of single "quotes" that surround it.'
+    let strB = 'This string has "quotes" inside it because of single "quotes" that surround it.'
     console.log(strB)
 }
 
@@ -76,4 +76,13 @@
         for (let j = 0; j < 3; ++j)
             console.log(i * 3 + j + ": " + multiArr[i][j] + "\b")
     console.log()
+}
+
+// CLI argument parsing
+{
+    let argument_one = process.argv[2]
+    if (argument_one != undefined)
+    {
+        console.log(`You entered ${argument_one}.`)
+    }
 }
